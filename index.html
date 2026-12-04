@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Membership pages teardown · Millionaire Migrants</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0B1F3A;--ink-2:#3B4352;--muted:#6A6F7A;--red:#D42A22;--sand:#F6F1EA;--line:#E6DED2;color-scheme:light}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#fff;color:var(--ink);font-family:Inter,system-ui,sans-serif;font-size:16.5px;line-height:1.65;-webkit-font-smoothing:antialiased}
+header.top{background:var(--ink);color:#fff;border-bottom:4px solid var(--red)}
+header.top .in{max-width:860px;margin:0 auto;padding:48px 20px 40px}
+.kick{margin:0 0 10px;font-size:12.5px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:#F07A72}
+h1{margin:0;font-family:Newsreader,Georgia,serif;font-weight:400;font-size:clamp(34px,6vw,50px);line-height:1.08}
+.meta{margin:14px 0 0;color:#C9D3E1;font-size:14px}
+main{max-width:860px;margin:0 auto;padding:36px 20px 80px}
+.lead{font-size:19px;line-height:1.6;margin:0 0 14px}
+.lead + p{color:var(--muted);font-size:14.5px}
+nav.toc{margin:28px 0 8px;padding:18px 22px;background:var(--sand);border:1px solid var(--line);border-radius:10px}
+nav.toc b{display:block;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--red);margin-bottom:8px}
+nav.toc ol{margin:0;padding-left:20px;columns:2;column-gap:28px;font-size:15px}
+nav.toc a{color:var(--ink);text-decoration:none}
+nav.toc a:hover{color:var(--red)}
+@media (max-width:600px){nav.toc ol{columns:1}}
+h2{font-family:Newsreader,Georgia,serif;font-weight:400;font-size:clamp(26px,4vw,32px);line-height:1.15;margin:56px 0 12px;padding-top:20px;border-top:2px solid var(--ink)}
+h2 + p{font-weight:600}
+p{margin:0 0 14px}
+ul,ol{margin:0 0 16px;padding-left:22px}
+li{margin-bottom:8px}
+li::marker{color:var(--red)}
+strong{font-weight:600}
+code{font-size:.9em;background:var(--sand);padding:1px 5px;border-radius:4px}
+.tw{overflow-x:auto;margin:6px 0 18px;border:1px solid var(--line);border-radius:10px}
+table{width:100%;border-collapse:collapse;font-size:14.5px;line-height:1.5}
+th,td{text-align:left;vertical-align:top;padding:11px 14px;border-bottom:1px solid var(--line)}
+th{background:var(--sand);font-weight:600;white-space:nowrap}
+tr:last-child td{border-bottom:none}
+td:first-child{font-weight:600}
+.checks{list-style:none;padding:0}
+.checks li{display:flex;gap:12px;align-items:flex-start}
+.checks li::before{content:"";flex:0 0 16px;height:16px;margin-top:4px;border:2px solid var(--ink);border-radius:3px}
+footer{border-top:1px solid var(--line);color:var(--muted);font-size:13.5px}
+footer .in{max-width:860px;margin:0 auto;padding:22px 20px 40px}
+</style>
+</head>
+<body>
+<header class="top"><div class="in">
+  <p class="kick">Millionaire Migrants · Internal review</p>
+  <h1>Membership pages teardown</h1>
+  <p class="meta">1 December 2026 · Covers the $20 Membership and Inner Circle ($4,950/yr) pages in Irena's draft</p>
+</div></header>
+
+<main>
+<p class="lead">Both pages look credible and are well built, but neither will hit its year-one target on page quality alone. The $20 page sells 11 tools that don't exist yet, with no proof, and 10,000 members by month 12 needs roughly 1,200 new members a month. The Inner Circle page is the stronger of the two, but its 50 seats will be sold on calls to warm leads, not by the page.</p>
+<p>Reviewed: Irena's draft (Millionaire Migrants 1.html), the $20 Membership page and the Inner Circle page at $4,950 a year, on desktop and phone.</p>
+
+<nav class="toc" aria-label="Contents"><b>Contents</b><ol>
+<li><a href="#scorecard">Scorecard</a></li><li><a href="#math">The goal math</a></li><li><a href="#m-good">$20: what works</a></li><li><a href="#m-bad">$20: what's wrong</a></li><li><a href="#ic-good">Inner Circle: what works</a></li><li><a href="#ic-bad">Inner Circle: what's wrong</a></li><li><a href="#convert">Would it convert?</a></li><li><a href="#bottlenecks">Bottlenecks, ranked</a></li><li><a href="#sponsors">The sponsor model</a></li><li><a href="#site">The rest of the website</a></li><li><a href="#fixes">Fix list, in order</a></li><li><a href="#questions">Open questions</a></li>
+</ol></nav>
+
+<h2 id="scorecard">Scorecard</h2>
+<p>The Inner Circle page is closer to ready. Both pages fail on the same thing: there is no proof yet.</p>
+<div class="tw"><table>
+<thead><tr><th>Area</th><th>$20 Membership</th><th>Inner Circle ($4,950/yr)</th></tr></thead>
+<tbody>
+<tr><td>Offer clarity</td><td>Good. Price, plan and contents are clear</td><td>Good. The "Your year" timeline makes it concrete</td></tr>
+<tr><td>Headline</td><td>Weak. Generic, plus a "(worth over $X,XXX)" placeholder</td><td>Good. Speaks to the buyer's situation</td></tr>
+<tr><td>Proof</td><td>None. No member count, quotes or screenshots</td><td>None. No testimonials at $4,950</td></tr>
+<tr><td>Risk reversal</td><td>30-day refund, cancel anytime</td><td>60-day full refund</td></tr>
+<tr><td>Friction</td><td>Low, but a forced consent box before checkout</td><td>Medium. 3-step application, Dubai travel</td></tr>
+<tr><td>Delivery risk</td><td>High. 11 tools, weekly vault episode, 2 early episodes a week</td><td>High. Weekly Q&amp;A, monthly demo, 3 meetups and a trip</td></tr>
+<tr><td>Phone layout</td><td>Fixed on 1 Dec</td><td>Fixed on 1 Dec</td></tr>
+<tr><td>Converts warm traffic?</td><td>Yes, modestly</td><td>Yes, with a sales call</td></tr>
+<tr><td>Converts cold ads?</td><td>Unlikely without proof</td><td>No</td></tr>
+</tbody></table></div>
+
+<h2 id="math">The goal math</h2>
+<p>The 10,000 target is a traffic and retention problem first, a page problem second. At 7% monthly churn, ending month 12 with 10,000 members takes about 1,200 new members every month, or 40 a day.</p>
+<p>Revenue if both targets are hit:</p>
+<ul>
+<li><strong>$20 Membership:</strong> 10,000 × $20 = $200,000 a month by month 12, a $2.4M yearly run-rate. With steady growth, year-one cash is roughly half that (about $1.2M), before payment fees, VAT and refunds.</li>
+<li><strong>Inner Circle:</strong> 50 × $4,950 = $247,500, before the cost of venues, dinners, the excursion and staff time.</li>
+</ul>
+<p>New members needed per month to reach 10,000 by month 12. Churn rates are assumptions, not benchmarks:</p>
+<div class="tw"><table>
+<thead><tr><th>Monthly churn</th><th>New members a month</th><th>Per day</th><th>Gross sign-ups in the year</th></tr></thead>
+<tbody>
+<tr><td>5%</td><td>1,090</td><td>36</td><td>13,100</td></tr>
+<tr><td>7%</td><td>1,200</td><td>40</td><td>14,400</td></tr>
+<tr><td>10%</td><td>1,390</td><td>46</td><td>16,700</td></tr>
+</tbody></table></div>
+<p>If 3% of join-page visitors buy (an assumption), 1,200 members a month needs about 40,000 join-page visitors a month. At 1%, it needs 120,000.</p>
+<p>For Inner Circle, 50 seats at an assumed 40 to 50% of applicants being a fit and 1 in 3 calls closing means roughly 250 to 450 applications. The obvious source is Savory &amp; Partners' 12,000 past clients: 2 to 4% of them applying covers it.</p>
+<p>To check whether this is reachable, compare these numbers with the channel's real monthly views, click-throughs to the site and email list size (see Open questions).</p>
+
+<h2 id="m-good">$20 Membership: what works</h2>
+<p>The structure is right. It's a cheap, low-risk offer with a lot visibly inside it, and it catches people who aren't ready yet.</p>
+<ul>
+<li><strong>A Lenny-style value stack.</strong> One price and a long list of things you get. It reads as "a lot for $20".</li>
+<li><strong>Angle swap.</strong> People arriving from the early-access, audit, business, news and guides links each see a headline matching what they clicked. Matching the headline to the click is the cheapest conversion gain there is.</li>
+<li><strong>Email first.</strong> The opening section takes the email before checkout, so abandoned checkouts can be followed up.</li>
+<li><strong>Low risk.</strong> Founding price locked in, cancel anytime, 30-day refund.</li>
+<li><strong>A free fallback.</strong> "Not ready yet?" offers the weekly roundup, which catches the large majority who won't pay today.</li>
+<li><strong>Inner Circle as the second plan.</strong> Showing $4,950 next to $20 makes $20 feel small and plants the upsell.</li>
+<li><strong>The FAQ closes the quiz loop.</strong> "I took the Mobility Risk Audit. Where's my full report?" ties the free lead magnet to the paid plan.</li>
+<li><strong>Wider than relocation.</strong> "Is this only for people moving countries? No." fits the brand's move into business advice.</li>
+</ul>
+
+<h2 id="m-bad">$20 Membership: what's wrong</h2>
+<p>The biggest problem isn't on the page: the product it sells doesn't exist yet. After that, it's missing proof.</p>
+<ol>
+<li><strong>The tools aren't built.</strong> Eleven tools carry the pitch, and two already say "Coming soon". If launch ships with fewer working tools than the page shows, expect refunds, chargebacks and damage to Jeremy's name. Launch with what works and label the rest as coming.</li>
+<li><strong>No proof anywhere.</strong> Lenny's page works because every card is a brand people already pay for (Notion, Linear). Nobody knows "Company Setup Finder", so "$XXX VALUE" means nothing until they see it working. Swap the member pass graphic for a screenshot or 10-second clip of a real Mobility Risk Audit report.</li>
+<li><strong>Made-up values would backfire.</strong> This audience is founders and investors, and they'll discount the whole page if the dollar values look invented. Tie each value to a real cost (an S&amp;P consultation, an hour with a tax adviser) or drop the values.</li>
+<li><strong>The default headline is generic.</strong> "Grow your wealth and your business across borders" could be any newsletter. The angle headlines are much stronger, for example "Your score is free. Your top three risks are inside." The default should make a concrete promise too.</li>
+<li><strong>Three audiences at once.</strong> Founders, investors and families want different things, and the default copy tries to serve all three. The angle system solves this only if every link (YouTube description, ads, emails) carries an <code>?angle=</code>.</li>
+<li><strong>The consent box blocks checkout.</strong> People must tick "Send me membership emails and the free weekly roundup" before they can join. Under GDPR, marketing consent can't be a condition of buying, and the box is an extra step. Make it optional, and keep it as required only on the free roundup form.</li>
+<li><strong>No annual plan.</strong> Lenny sells annual only. A $200-a-year option (two months free) brings cash in earlier and cuts churn, the biggest threat to 10,000.</li>
+<li><strong>The free newsletter has two names.</strong> Home calls it "The Millionaire Migrants Minute", this page calls it "the weekly roundup". Pick one.</li>
+<li><strong>Placeholders.</strong> "(worth over $X,XXX)", "JOIN [X,XXX]+ MEMBERS" and fourteen "$XXX VALUE" tags. Take the member count line off until there's a number worth showing.</li>
+<li><strong>Promises that become weekly work.</strong> Every episode two days early and uncut, a members-only episode every week, Unplugged and new guides every month. That's on top of two YouTube videos a week. Commit only to a cadence the team can keep for 12 months.</li>
+<li><strong>On phones, ten of the eleven tools are off-screen.</strong> The swipe row added on 1 Dec fixed the length, but most people won't swipe through all of it. Put the 3 strongest tools first.</li>
+</ol>
+
+<h2 id="ic-good">Inner Circle: what works</h2>
+<p>This is the better page. It sells a year of concrete experiences, not a feature list, which is what Hampton does well.</p>
+<ul>
+<li><strong>It opens on the buyer's situation.</strong> "You're moving your life, your money and your business across borders. Don't plan it alone."</li>
+<li><strong>"Your year" is the strongest section on either page.</strong> It turns $4,950 into four dated things you'll do: three Dubai meetups and an excursion.</li>
+<li><strong>The savings calculator</strong> gives a rational reason to say yes to an emotional purchase.</li>
+<li><strong>"Which sounds most like you?"</strong> lets each type of buyer see their own version of the value.</li>
+<li><strong>"What we don't do"</strong> (no deals, no partner pitches, no personal advice) builds trust by saying no.</li>
+<li><strong>The application qualifies early.</strong> "Could you make the Dubai meetups?" filters out people who would ask for a refund later.</li>
+<li><strong>A 60-day full refund</strong> and a 50-seat cap give a reason to apply now.</li>
+<li><strong>The "If you're reading this" letter</strong> borrows Hampton's personal tone and works.</li>
+</ul>
+
+<h2 id="ic-bad">Inner Circle: what's wrong</h2>
+<p>The main gaps are proof and the S&amp;P angle. At $4,950, buyers want to know who else is in the room and whether this is a sales funnel.</p>
+<ol>
+<li><strong>No social proof at $4,950.</strong> Hampton's page carries dozens of named member quotes. Before the first cohort, use what exists: Jeremy's track record, S&amp;P client stories (with permission), photos of Jeremy with clients and of the Concentrik venue, and "founding member" framing.</li>
+<li><strong>The calculator makes it look like an S&amp;P discount club.</strong> The default is $60,000 of S&amp;P spend at 10% off, for a $6,000 saving. That only holds for someone already buying a large S&amp;P engagement. It also contradicts the rule "No pitching. Nobody sells to members." Keep it, but move it lower and frame it as "if you'd use S&amp;P anyway".</li>
+<li><strong>Three trips to Dubai.</strong> The real price is $4,950 plus flights and hotels for three Dubai meetups and one excursion. For a member in London or Toronto that can double the cost. Unless the audience is mostly near Dubai, consider one meetup in another hub, or a remote option for the talks.</li>
+<li><strong>Too much rests on Jeremy.</strong> A weekly live Q&amp;A, a monthly live Blueprint, three meetups and a trip for 50 people is a lot of founder time. Missed sessions in the first 60 days turn into refunds. Say which sessions the senior advisors run.</li>
+<li><strong>Jargon.</strong> "Blueprint" and "live demo Blueprint" are never explained. Add one line saying what the Blueprint is and what it costs.</li>
+<li><strong>The scarcity has to be real.</strong> "[X] of [50] places left" works only if the number is true and updated. If it isn't, drop the counter and keep "Capped at 50".</li>
+<li><strong>Pay in full only.</strong> "Billed yearly" means $4,950 upfront. A quarterly or monthly plan (for example 12 × $450) usually lifts how many approved applicants actually pay.</li>
+<li><strong>Price and cap drift.</strong> The 26 Nov decision was $4,000 with no cap. The page says $4,950, capped at 50, and the team is calling it "$5k". Settle it before launch.</li>
+<li><strong>Placeholders.</strong> The [X]% discount, [X] working days, "Are the live sessions recorded? [To confirm]" and the upgrade terms for $20 members.</li>
+</ol>
+
+<h2 id="convert">Would it convert?</h2>
+<p>Yes for warm traffic, no for cold. Neither page is the main thing standing between you and the targets.</p>
+<p><strong>$20 Membership.</strong> For warm traffic (YouTube viewers who click from a video, people who finish the audit), yes. The page is clear, cheap and low risk. How far it goes depends on how many people reach it and whether the tools are real, not on the design. For cold paid traffic, mostly no: unknown tools, no proof, and a $20 monthly charge from a brand the visitor met 30 seconds ago.</p>
+<p><strong>Inner Circle.</strong> It's a good closing document for people who already trust Jeremy. It won't sell $4,950 to strangers by itself, and it doesn't need to: 50 buyers is a target for sales calls. Treat the page as what a lead reads before and after the call.</p>
+<p><strong>Likely result if launched as it stands:</strong> steady $20 sign-ups from the channel, well short of 1,200 a month unless the channel and email list are large. Inner Circle fills slowly, mostly from S&amp;P's client base.</p>
+
+<h2 id="bottlenecks">Bottlenecks, ranked</h2>
+<p>Traffic and the unbuilt product limit you long before the page design does.</p>
+<div class="tw"><table>
+<thead><tr><th>#</th><th>Bottleneck</th><th>Why it matters</th><th>Fix</th></tr></thead>
+<tbody>
+<tr><td>1</td><td>Traffic into the pages</td><td>10,000 needs about 1,200 new members a month</td><td>A link with <code>?angle=</code> in every video; the audit as the main free offer; grow the email list</td></tr>
+<tr><td>2</td><td>Tools not built</td><td>They're the core of the $20 promise</td><td>Launch with 2 or 3 working tools (full audit report, Country Compare, Ask the Archive), the rest marked as coming</td></tr>
+<tr><td>3</td><td>Churn</td><td>At 7 to 10% a month, about a third of the year's sign-ups only replace people who left</td><td>Annual plan, onboarding emails, a weekly reason to log in (Rule Watch alerts)</td></tr>
+<tr><td>4</td><td>No checkout, login or member area</td><td>There's nothing to buy yet</td><td>Pick the member platform and a payment provider that handles VAT on digital sales</td></tr>
+<tr><td>5</td><td>No proof</td><td>Both pages ask for trust without evidence</td><td>Give 50 to 100 people free beta access in exchange for quotes; collect YouTube comments with permission</td></tr>
+<tr><td>6</td><td>Jeremy's time</td><td>Weekly live sessions plus 2 videos a week plus meetups</td><td>Senior advisors run the weekly calls; Jeremy does monthly ones</td></tr>
+<tr><td>7</td><td>How the site is built</td><td>One HTML file loading pages inside frames: Google can't index the pages, analytics can't track each page, links like #join are unreliable</td><td>Rebuild as normal pages before sending traffic</td></tr>
+<tr><td>8</td><td>The S&amp;P link</td><td>Members and sponsors may see a sales funnel for S&amp;P</td><td>Disclose it clearly; keep S&amp;P offers inside Inner Circle</td></tr>
+</tbody></table></div>
+
+<h2 id="sponsors">How this serves the sponsor model</h2>
+<p>Paid members show sponsors the audience has money and intent, but the free email list and the audit data are the assets sponsors buy most directly.</p>
+<ul>
+<li><strong>What sponsors pay for:</strong> reach and who the audience is. 10,000 people paying $20 a month is a stronger signal to a private bank or a relocation firm than extra views.</li>
+<li><strong>The cheaper sponsor asset is free.</strong> Newsletter subscribers can be sold as sponsor slots straight away. Audit completions come with self-reported data (wealth band, citizenship, planned move) that let you sell targeted sponsorships. Report all four numbers to sponsors: free subscribers, audit completions by segment, paid members and Inner Circle members.</li>
+<li><strong>The membership may out-earn sponsors.</strong> If the targets are hit, memberships bring in about $1.2M plus $247,500 in year one. Plan for that rather than treating membership numbers only as a sponsor pitch.</li>
+<li><strong>Decide the sponsor policy before you sell.</strong> "0 paid recommendations, ever" and "No sponsors" in Inner Circle are strong trust promises. Sponsors in this niche are banks, citizenship-by-investment programmes, law firms and relocation services, and several compete with S&amp;P. Expect S&amp;P's competitors to turn down a channel that funnels clients to S&amp;P.</li>
+<li><strong>Broadening into business advice</strong> widens reach for sponsors but blurs the relocation positioning of both pages. "Grow across borders" on the $20 page is a good umbrella that covers both. Keep it.</li>
+</ul>
+
+<h2 id="site">The rest of the website</h2>
+<p>The home page is clean and credible. It has one contradiction with the offer and one technical issue that blocks launch.</p>
+<p><strong>Good:</strong> a clear editorial look, sponsor disclosure up front, the trust strip (4.5 on Trustpilot, 12,000+ people helped), the latest-episode feature card, search by topic and Jeremy's bio.</p>
+<p><strong>Fix:</strong></p>
+<ul>
+<li><strong>The home membership card contradicts the offer.</strong> It promises "the member community" for $20, but the community is Inner Circle only.</li>
+<li><strong>The opening section is a 4-slide carousel</strong>, with membership on slide 3. Most visitors never see slides 2 to 4. Give the audit or the membership a fixed spot under the opening section.</li>
+<li><strong>"Featured in" shows "[Media logo]" placeholders.</strong> Remove the strip until there are real logos.</li>
+<li><strong>"Log in" says "coming soon".</strong> Fine for the prototype, but every menu link needs a real destination at launch.</li>
+<li><strong>The free newsletter has two names:</strong> "The Millionaire Migrants Minute" here, "weekly roundup" on the $20 page.</li>
+<li><strong>How it's built.</strong> The whole site is one 1.2 MB HTML file with every page packed inside and shown in frames, with #hash links. That's fine for a prototype. For launch it means Google can't index the pages, analytics can't track each page separately and shared links are unreliable. Rebuild it as normal pages.</li>
+</ul>
+
+<h2 id="fixes">Fix list, in order</h2>
+<p>Decisions first, then proof, then the build. Nothing on this list needs a redesign.</p>
+<ul class="checks">
+<li>Settle Inner Circle's price and cap: $4,000 or $4,950, capped at 50 or not.</li>
+<li>Decide which 2 or 3 tools ship on day one. Mark the rest as coming, and remove the $XXX values or tie them to real costs.</li>
+<li>Replace the member pass graphic on the $20 page with a real screenshot or short clip of a tool.</li>
+<li>Make marketing consent optional at checkout.</li>
+<li>Add an annual $20 plan (for example $200 a year).</li>
+<li>Rewrite the default $20 headline as a concrete promise, and put an <code>?angle=</code> link in every video description and ad.</li>
+<li>Inner Circle: add founding-member proof, explain the Blueprint in one line, add a payment plan, and move the savings calculator lower.</li>
+<li>Home: drop "member community" from the $20 card, take membership out of the carousel, remove the media-logo placeholders and give the newsletter one name.</li>
+<li>Recruit 50 to 100 free beta members for quotes and screenshots before launch.</li>
+<li>Email S&amp;P's past clients about Inner Circle before anyone else hears about it.</li>
+<li>Rebuild the prototype as real pages, with checkout, login and analytics, before driving traffic.</li>
+</ul>
+
+<h2 id="questions">Open questions</h2>
+<p>The first one decides whether 10,000 is a stretch or out of reach.</p>
+<ul>
+<li>What are the channel's monthly views, subscribers, click-throughs to the site and email list size today?</li>
+<li>Which tools can really be built by launch, and who builds them?</li>
+<li>How many of the likely Inner Circle buyers live in or near Dubai?</li>
+<li>Who runs the weekly Q&amp;A when Jeremy can't?</li>
+<li>Will MM take sponsors that compete with Savory &amp; Partners?</li>
+</ul>
+</main>
+<footer><div class="in">Internal review for the Millionaire Migrants team. Not for public distribution.</div></footer>
+</body>
+</html>
